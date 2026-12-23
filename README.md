@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003b2a,100:00ff9c&height=210&section=header&text=JHONS%20SIMATUPANG&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Embedded%20Systems%20%C2%B7%20IoT%20%C2%B7%20Hardware%20Engineering&descAlignY=58&descSize=16&descColor=00ff9c" width="100%" />
+<img src="./assets/network-banner.svg" width="100%" alt="Jhons Janner Samuel .S — Animated Network Banner" />
 
 <a href="https://porto-folio-weld.vercel.app/">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2500&pause=900&color=00FF9C&background=00000000&center=true&vCenter=true&width=680&height=40&lines=%3E+Embedded+Systems+%26+Firmware;%3E+Internet+of+Things+%28IoT%29;%3E+Wireless+Power+Transfer;%3E+FPGA+%26+Digital+Design;%3E+PCB+Design+%26+Hardware+Debugging;%3E+Learning+by+Doing" alt="typing" />
