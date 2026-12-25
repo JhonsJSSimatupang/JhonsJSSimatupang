@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Jhons Janner Samuel Simatupang, Teknik Komputer, Universitas Brawijaya" />
+<img src="./assets/hero.svg" width="100%" alt="Jhons Janner Samuel Simatupang, Teknik Komputer, Universitas Brawijaya" />
 
 ![views](https://komarev.com/ghpvc/?username=JhonsJSSimatupang&label=VISITORS&color=00ff9c&labelColor=000000&style=flat-square)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=00ff9c)](https://porto-folio-weld.vercel.app/)
@@ -40,26 +40,19 @@ Sehari-hari saya asisten di Laboratorium Robotika & Embedded System dan meneliti
 
 </div>
 
-## Proyek yang bisa dibuka
+## Proyek
 
-Klik kartunya untuk masuk ke repo.
-
-<div align="center">
-
-<a href="https://github.com/JhonsJSSimatupang/Realtime-ROS2-Autonomous-Vehicle-Safety"><img src="./assets/proyek-ros2.svg" width="400" alt="Kendaraan otonom: menghindari tabrakan secara real-time dengan ROS 2 dan Simulink, diuji di simulator CARLA" /></a>
-<a href="https://github.com/JhonsJSSimatupang/Solar-Tracker-Control-Simulation"><img src="./assets/proyek-solar.svg" width="400" alt="Solar tracker dua sumbu dengan kontrol PID: energi 32 persen lebih tinggi dari panel tetap di simulasi" /></a>
-<a href="https://github.com/JhonsJSSimatupang/Optimal-Data-Center-Cooling"><img src="./assets/proyek-cooling.svg" width="400" alt="Pendingin data center: Nonlinear MPC memangkas listrik pendinginan 35 persen di simulasi, proyek tim" /></a>
-<a href="https://github.com/JhonsJSSimatupang/Optimizing-Antenna-Performance-in-an-Indoor-Propagation-Environment"><img src="./assets/proyek-antenna.svg" width="400" alt="Antena dalam ruangan: mencari posisi antena dengan daya pancar paling kecil memakai ray tracing, proyek tim" /></a>
-<a href="https://github.com/JhonsJSSimatupang/Project-Sistem-Digital-Lanjut---Snake-Game-VHDL-FPGA-Basys-3"><img src="./assets/proyek-snake.svg" width="400" alt="Snake di FPGA: game Snake dalam VHDL di Basys 3 dengan VGA dan keyboard PS/2" /></a>
-<a href="https://github.com/JhonsJSSimatupang/Sistem-pendeteksi-kebocoran-Project-MnM"><img src="./assets/proyek-gas.svg" width="400" alt="Deteksi gas LPG: ESP32 dan sensor MQ-6 memberi alarm lewat LCD, buzzer, dan LED" /></a>
-
-</div>
-
-| Repo lain | Isinya |
-|:--|:--|
-| [Pipeline Telematika Bus](https://github.com/JhonsJSSimatupang/PID-C-05) | Pemantauan bus kota secara real-time dengan MQTT, Kafka, dan Spark. Proyek kelompok. |
-| [Server Monitoring Stack](https://github.com/JhonsJSSimatupang/Monitoring-Server) | Memantau server dan container dengan Docker, Prometheus, dan Grafana, lengkap dengan alert. |
-| [SiHADIR](https://github.com/JhonsJSSimatupang/Proyek-Rekayasa-Sistem-Komputer-) | Arsitektur sistem kehadiran terintegrasi, dimodelkan di MATLAB System Composer. |
+| Proyek | Isinya | Dibuat dengan |
+|:--|:--|:--|
+| [**Autonomous Vehicle Safety**](https://github.com/JhonsJSSimatupang/Realtime-ROS2-Autonomous-Vehicle-Safety) | Menghindari tabrakan secara real-time, diuji di simulator CARLA | ROS 2, Simulink |
+| [**Solar Tracker**](https://github.com/JhonsJSSimatupang/Solar-Tracker-Control-Simulation) | Panel dua sumbu mengikuti matahari, energi +32% dari panel tetap di simulasi | MATLAB, Simscape |
+| [**Optimal Data Center Cooling**](https://github.com/JhonsJSSimatupang/Optimal-Data-Center-Cooling) | Nonlinear MPC, listrik pendinginan turun 35% di simulasi. Proyek tim | Simulink, Simscape |
+| [**Indoor Antenna Optimization**](https://github.com/JhonsJSSimatupang/Optimizing-Antenna-Performance-in-an-Indoor-Propagation-Environment) | Mencari posisi antena dengan daya pancar paling kecil. Proyek tim | MATLAB |
+| [**Snake Game di FPGA**](https://github.com/JhonsJSSimatupang/Project-Sistem-Digital-Lanjut---Snake-Game-VHDL-FPGA-Basys-3) | Game Snake dengan VGA dan keyboard PS/2 di Basys 3 | VHDL, Vivado |
+| [**Deteksi Gas LPG**](https://github.com/JhonsJSSimatupang/Sistem-pendeteksi-kebocoran-Project-MnM) | Alarm kebocoran lewat LCD, buzzer, dan LED | ESP32, C++ |
+| [**Pipeline Telematika Bus**](https://github.com/JhonsJSSimatupang/PID-C-05) | Pemantauan bus kota secara real-time. Proyek kelompok | MQTT, Kafka, Spark |
+| [**Server Monitoring Stack**](https://github.com/JhonsJSSimatupang/Monitoring-Server) | Memantau server dan container, lengkap dengan alert | Docker, Grafana |
+| [**SiHADIR**](https://github.com/JhonsJSSimatupang/Proyek-Rekayasa-Sistem-Komputer-) | Arsitektur sistem kehadiran terintegrasi | System Composer |
 
 <details>
 <summary><b>Proyek yang belum punya repo publik</b></summary>
