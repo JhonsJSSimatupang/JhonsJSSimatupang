@@ -118,11 +118,11 @@ Sehari-hari saya asisten di Laboratorium Robotika & Embedded System dan meneliti
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=JhonsJSSimatupang&show_icons=true&include_all_commits=true&custom_title=Jhons%20Janner%20Samuel%27s%20GitHub%20Stats&theme=tokyonight&hide_border=true&bg_color=00000000" alt="Statistik GitHub Jhons Janner Samuel" />
+<p align="center"><img src="https://github-readme-stats.vercel.app/api?username=JhonsJSSimatupang&show_icons=true&custom_title=Jhons%20Janner%20Samuel%27s%20GitHub%20Stats&theme=tokyonight&hide_border=true&bg_color=00000000" alt="Statistik GitHub Jhons Janner Samuel" /></p>
 
-<img src="https://streak-stats.demolab.com?user=JhonsJSSimatupang&theme=tokyonight&hide_border=true&background=00000000" alt="Streak kontribusi GitHub" />
+<p align="center"><img src="https://streak-stats.demolab.com?user=JhonsJSSimatupang&theme=tokyonight&hide_border=true&background=00000000" alt="Streak kontribusi GitHub" /></p>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JhonsJSSimatupang&layout=compact&langs_count=6&hide=batchfile,tcl&theme=tokyonight&hide_border=true&bg_color=00000000" alt="Bahasa yang paling sering dipakai" />
+<p align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JhonsJSSimatupang&layout=compact&langs_count=6&hide=batchfile,tcl&theme=tokyonight&hide_border=true&bg_color=00000000" alt="Bahasa yang paling sering dipakai" /></p>
 
 </div>
 
