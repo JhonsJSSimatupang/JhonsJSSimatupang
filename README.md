@@ -1,19 +1,16 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Jhons Janner Samuel Simatupang, Teknik Komputer, Universitas Brawijaya" />
+<img src="./assets/header.svg" width="100%" alt="Jhons Janner Samuel Simatupang, Computer Engineering, Universitas Brawijaya" />
 
 ![views](https://komarev.com/ghpvc/?username=JhonsJSSimatupang&label=VISITORS&color=00ff9c&labelColor=000000&style=flat-square)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=00ff9c)](https://porto-folio-weld.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=00ff9c)](https://linkedin.com/in/jhons-janner-samuel-s)
-[![Instagram](https://img.shields.io/badge/Instagram-000000?style=flat-square&logo=instagram&logoColor=00ff9c)](https://instagram.com/Jhons_Smtpg)
 
 </div>
 
-Halo, saya **Jhons**, mahasiswa Teknik Komputer di Fakultas Ilmu Komputer, Universitas Brawijaya. Saya suka bagian ketika kode mulai menggerakkan sesuatu yang nyata: motor berputar, sensor membaca, LED menyala tanpa kabel.
+Hi, I'm **Jhons**, a Computer Engineering student at the Faculty of Computer Science, Universitas Brawijaya. I love the moment code starts to move something real: a motor spins, a sensor reads, an LED lights up without a wire.
 
-Sehari-hari saya asisten di Laboratorium Robotika & Embedded System dan meneliti transfer daya nirkabel. Tujuan saya menjadi **Embedded & IoT Engineer**.
+I work as an assistant at the Robotics & Embedded Systems Laboratory and research wireless power transfer. My goal is to become an **Embedded & IoT Engineer**.
 
-## Keahlian
+## Skills
 
 <div align="center">
 
@@ -40,89 +37,89 @@ Sehari-hari saya asisten di Laboratorium Robotika & Embedded System dan meneliti
 
 </div>
 
-## Proyek
+## Projects
 
-### Simulasi
+### Simulations
 
 <table>
 <tr>
 <td colspan="2" valign="top">
-<a href="https://github.com/JhonsJSSimatupang/Realtime-ROS2-Autonomous-Vehicle-Safety"><img src="https://raw.githubusercontent.com/JhonsJSSimatupang/Realtime-ROS2-Autonomous-Vehicle-Safety/HEAD/results/overtake_live_demo.gif" width="100%" alt="Animasi mobil otonom merencanakan jalur dan menyalip rintangan" /></a>
+<a href="https://github.com/JhonsJSSimatupang/Realtime-ROS2-Autonomous-Vehicle-Safety"><img src="https://raw.githubusercontent.com/JhonsJSSimatupang/Realtime-ROS2-Autonomous-Vehicle-Safety/HEAD/results/overtake_live_demo.gif" width="100%" alt="Animation of a self-driving car planning a path and overtaking obstacles" /></a>
 <h3><a href="https://github.com/JhonsJSSimatupang/Realtime-ROS2-Autonomous-Vehicle-Safety">Autonomous Vehicle Safety</a></h3>
-<p>Mobil otonom menghindari tabrakan secara real-time: melihat rintangan, merencanakan jalur, lalu menyalip.</p>
+<p>A self-driving car avoids collisions in real time: it detects obstacles, plans a path, then overtakes.</p>
 <p><code>ROS 2</code> <code>Simulink</code> <code>Python</code></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/JhonsJSSimatupang/Realtime-ROS2-Autonomous-Vehicle-Safety"><img src="https://raw.githubusercontent.com/JhonsJSSimatupang/Realtime-ROS2-Autonomous-Vehicle-Safety/HEAD/results/hero_tpp_hd.jpg" width="100%" alt="Mobil otonom di jalan kota simulator CARLA dengan kamera dan radar" /></a>
-<h3><a href="https://github.com/JhonsJSSimatupang/Realtime-ROS2-Autonomous-Vehicle-Safety">Uji di simulator CARLA</a></h3>
-<p>Sistem yang sama dijalankan di kota virtual, lengkap dengan kamera, lidar, dan radar jarak.</p>
+<a href="https://github.com/JhonsJSSimatupang/Realtime-ROS2-Autonomous-Vehicle-Safety"><img src="https://raw.githubusercontent.com/JhonsJSSimatupang/Realtime-ROS2-Autonomous-Vehicle-Safety/HEAD/results/hero_tpp_hd.jpg" width="100%" alt="Self-driving car on a city street in the CARLA simulator with camera and radar views" /></a>
+<h3><a href="https://github.com/JhonsJSSimatupang/Realtime-ROS2-Autonomous-Vehicle-Safety">Testing in the CARLA simulator</a></h3>
+<p>The same system running in a virtual city, complete with cameras, lidar, and radar.</p>
 <p><code>CARLA</code> <code>Unreal Engine</code></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/JhonsJSSimatupang/Solar-Tracker-Control-Simulation"><img src="https://raw.githubusercontent.com/JhonsJSSimatupang/Solar-Tracker-Control-Simulation/HEAD/docs/images/tracker_3d.gif" width="100%" alt="Animasi 3D tiga panel surya berputar mengikuti matahari" /></a>
+<a href="https://github.com/JhonsJSSimatupang/Solar-Tracker-Control-Simulation"><img src="https://raw.githubusercontent.com/JhonsJSSimatupang/Solar-Tracker-Control-Simulation/HEAD/docs/images/tracker_3d.gif" width="100%" alt="3D animation of three solar panels turning to follow the sun" /></a>
 <h3><a href="https://github.com/JhonsJSSimatupang/Solar-Tracker-Control-Simulation">Solar Tracker</a></h3>
-<p>Panel dua sumbu mengikuti matahari dari pagi sampai sore. Energi harian +32% dari panel tetap di simulasi.</p>
+<p>A dual-axis panel follows the sun from morning to evening. In simulation it collects 32% more daily energy than a fixed panel.</p>
 <p><code>MATLAB</code> <code>Simscape Multibody</code> <code>PID</code></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/JhonsJSSimatupang/Optimal-Data-Center-Cooling"><img src="https://raw.githubusercontent.com/JhonsJSSimatupang/Optimal-Data-Center-Cooling/HEAD/docs/results/overview.png" width="100%" alt="Grafik perbandingan termostat, PI, dan MPC" /></a>
+<a href="https://github.com/JhonsJSSimatupang/Optimal-Data-Center-Cooling"><img src="https://raw.githubusercontent.com/JhonsJSSimatupang/Optimal-Data-Center-Cooling/HEAD/docs/results/overview.png" width="100%" alt="Charts comparing thermostat, PI, and MPC control" /></a>
 <h3><a href="https://github.com/JhonsJSSimatupang/Optimal-Data-Center-Cooling">Optimal Data Center Cooling</a></h3>
-<p>Termostat, PI, dan MPC dibandingkan. MPC menurunkan listrik pendinginan 35% di simulasi. Proyek tim.</p>
+<p>Compares thermostat, PI, and MPC control. MPC cuts cooling electricity by 35% in simulation. Team project.</p>
 <p><code>Simulink</code> <code>Simscape Fluids</code> <code>MPC</code></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/JhonsJSSimatupang/Optimizing-Antenna-Performance-in-an-Indoor-Propagation-Environment"><img src="https://raw.githubusercontent.com/JhonsJSSimatupang/Optimizing-Antenna-Performance-in-an-Indoor-Propagation-Environment/HEAD/Images/coverage_feasibility.png" width="100%" alt="Peta kekuatan sinyal tiga antena di dalam ruangan" /></a>
+<a href="https://github.com/JhonsJSSimatupang/Optimizing-Antenna-Performance-in-an-Indoor-Propagation-Environment"><img src="https://raw.githubusercontent.com/JhonsJSSimatupang/Optimizing-Antenna-Performance-in-an-Indoor-Propagation-Environment/HEAD/Images/coverage_feasibility.png" width="100%" alt="Indoor signal strength maps for three antennas" /></a>
 <h3><a href="https://github.com/JhonsJSSimatupang/Optimizing-Antenna-Performance-in-an-Indoor-Propagation-Environment">Indoor Antenna Optimization</a></h3>
-<p>Peta sinyal di dalam ruangan untuk mencari antena dengan daya pancar paling kecil. Proyek tim.</p>
+<p>Maps indoor signal strength to find the antenna that needs the least transmit power. Team project.</p>
 <p><code>MATLAB</code> <code>Ray Tracing</code></p>
 </td>
 </tr>
 </table>
 
-### Lainnya
+### More projects
 
-| Proyek | Isinya | Dibuat dengan |
+| Project | What it does | Built with |
 |:--|:--|:--|
-| [**Snake Game di FPGA**](https://github.com/JhonsJSSimatupang/Project-Sistem-Digital-Lanjut---Snake-Game-VHDL-FPGA-Basys-3) | Game Snake dengan VGA dan keyboard PS/2 di Basys 3 | VHDL, Vivado |
-| [**Deteksi Gas LPG**](https://github.com/JhonsJSSimatupang/Sistem-pendeteksi-kebocoran-Project-MnM) | Alarm kebocoran lewat LCD, buzzer, dan LED | ESP32, C++ |
-| [**Pipeline Telematika Bus**](https://github.com/JhonsJSSimatupang/PID-C-05) | Pemantauan bus kota secara real-time. Proyek kelompok | MQTT, Kafka, Spark |
-| [**Server Monitoring Stack**](https://github.com/JhonsJSSimatupang/Monitoring-Server) | Memantau server dan container, lengkap dengan alert | Docker, Grafana |
-| [**SiHADIR**](https://github.com/JhonsJSSimatupang/Proyek-Rekayasa-Sistem-Komputer-) | Arsitektur sistem kehadiran terintegrasi | System Composer |
+| [**Snake Game on FPGA**](https://github.com/JhonsJSSimatupang/Project-Sistem-Digital-Lanjut---Snake-Game-VHDL-FPGA-Basys-3) | The Snake game with VGA output and a PS/2 keyboard on a Basys 3 board | VHDL, Vivado |
+| [**LPG Gas Leak Detector**](https://github.com/JhonsJSSimatupang/Sistem-pendeteksi-kebocoran-Project-MnM) | Warns of gas leaks through an LCD, a buzzer, and LEDs | ESP32, C++ |
+| [**Bus Telematics Pipeline**](https://github.com/JhonsJSSimatupang/PID-C-05) | Monitors city buses in real time. Group project | MQTT, Kafka, Spark |
+| [**Server Monitoring Stack**](https://github.com/JhonsJSSimatupang/Monitoring-Server) | Monitors servers and containers, with alerts | Docker, Grafana |
+| [**SiHADIR**](https://github.com/JhonsJSSimatupang/Proyek-Rekayasa-Sistem-Komputer-) | Architecture of an integrated attendance system | System Composer |
 
 <details>
-<summary><b>Proyek yang belum punya repo publik</b></summary>
+<summary><b>Projects without a public repo yet</b></summary>
 <br/>
 
-| Proyek | Isinya |
+| Project | What it does |
 |:--|:--|
-| Smart Feeder | Pemberi pakan otomatis berbasis ESP32 dan C++ |
-| Coffee Vending Machine | Perancangan perangkat lunak, proyek kelompok Rekayasa Perangkat Lunak |
-| Academic Information System | Portal akademik multi-peran dengan MySQL |
-| KKN Sumberarum | Revitalisasi website Desa Sumberarum, Blitar |
-| 3D Mechanical Design | Desain mekanik untuk cetak 3D di Fusion 360 |
+| Smart Feeder | Automatic feeder built with an ESP32 and C++ |
+| Coffee Vending Machine | Software design for a Software Engineering group project |
+| Academic Information System | Multi-role academic portal with MySQL |
+| Sumberarum Village Website | Website revamp for Sumberarum Village, Blitar |
+| 3D Mechanical Design | Mechanical designs for 3D printing, made in Fusion 360 |
 
 </details>
 
-## Peran saya
+## My roles
 
-- **Peneliti, BAV WP5:** resonant inductive power transfer
-- **Asisten Laboratorium:** Robotika & Embedded System, Universitas Brawijaya
-- **Chief Design Officer, SOZO STEMplay:** startup permainan anak berbasis STEM
-- **KKN MMD:** revitalisasi website Desa Sumberarum, Blitar
+- **Researcher, BAV WP5:** resonant inductive power transfer
+- **Laboratory Assistant:** Robotics & Embedded Systems, Universitas Brawijaya
+- **Chief Design Officer, SOZO STEMplay:** a startup making STEM-based children's games
+- **Community Service Program (KKN MMD):** website revamp for Sumberarum Village, Blitar
 
 ## GitHub Stats
 
 <div align="center">
 
-<p align="center"><img src="https://github-readme-stats.vercel.app/api?username=JhonsJSSimatupang&show_icons=true&custom_title=Jhons%20Janner%20Samuel%27s%20GitHub%20Stats&theme=tokyonight&hide_border=true&bg_color=00000000" alt="Statistik GitHub Jhons Janner Samuel" /></p>
+<p align="center"><img src="https://github-readme-stats.vercel.app/api?username=JhonsJSSimatupang&show_icons=true&custom_title=Jhons%20Janner%20Samuel%27s%20GitHub%20Stats&theme=tokyonight&hide_border=true&bg_color=00000000" alt="Jhons Janner Samuel's GitHub stats" /></p>
 
-<p align="center"><img src="https://streak-stats.demolab.com?user=JhonsJSSimatupang&theme=tokyonight&hide_border=true&background=00000000" alt="Streak kontribusi GitHub" /></p>
+<p align="center"><img src="https://streak-stats.demolab.com?user=JhonsJSSimatupang&theme=tokyonight&hide_border=true&background=00000000" alt="GitHub contribution streak" /></p>
 
-<p align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JhonsJSSimatupang&layout=compact&langs_count=6&hide=batchfile,tcl&theme=tokyonight&hide_border=true&bg_color=00000000" alt="Bahasa yang paling sering dipakai" /></p>
+<p align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JhonsJSSimatupang&layout=compact&langs_count=6&hide=batchfile,tcl&theme=tokyonight&hide_border=true&bg_color=00000000" alt="Most used languages" /></p>
 
 </div>
 
@@ -130,7 +127,7 @@ Sehari-hari saya asisten di Laboratorium Robotika & Embedded System dan meneliti
 
 <div align="center">
 
-Punya ide yang butuh perangkat keras dan kode sekaligus? Ayo ngobrol.
+Got an idea that needs both hardware and code? Let's talk.
 
 <p>
 <a href="https://github.com/JhonsJSSimatupang"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
@@ -139,6 +136,6 @@ Punya ide yang butuh perangkat keras dan kode sekaligus? Ayo ngobrol.
 <a href="https://porto-folio-weld.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-2F86C9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 </p>
 
-<img src="./assets/ombak.svg" width="100%" alt="" />
+<img src="./assets/wave.svg" width="100%" alt="" />
 
 </div>
