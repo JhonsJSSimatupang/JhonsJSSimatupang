@@ -114,12 +114,15 @@ Sehari-hari saya asisten di Laboratorium Robotika & Embedded System dan meneliti
 - **Chief Design Officer, SOZO STEMplay:** startup permainan anak berbasis STEM
 - **KKN MMD:** revitalisasi website Desa Sumberarum, Blitar
 
-## Statistik
+## GitHub Stats
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=JhonsJSSimatupang&show_icons=true&hide_rank=true&hide=issues&custom_title=Statistik%20GitHub&locale=id&bg_color=101823&title_color=e8eef5&text_color=a3b3c4&icon_color=7fc4f5&border_color=2c3d52&border_radius=12&card_width=400" width="400" alt="Statistik GitHub" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JhonsJSSimatupang&layout=compact&langs_count=6&hide=batchfile,tcl&custom_title=Bahasa%20terbanyak&bg_color=101823&title_color=e8eef5&text_color=a3b3c4&icon_color=7fc4f5&border_color=2c3d52&border_radius=12&card_width=400" width="400" alt="Bahasa yang paling sering dipakai" />
+<img src="https://github-readme-stats.vercel.app/api?username=JhonsJSSimatupang&show_icons=true&include_all_commits=true&custom_title=Jhons%20Janner%20Samuel%27s%20GitHub%20Stats&theme=tokyonight&hide_border=true&bg_color=00000000" alt="Statistik GitHub Jhons Janner Samuel" />
+
+<img src="https://streak-stats.demolab.com?user=JhonsJSSimatupang&theme=tokyonight&hide_border=true&background=00000000" alt="Streak kontribusi GitHub" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JhonsJSSimatupang&layout=compact&langs_count=6&hide=batchfile,tcl&theme=tokyonight&hide_border=true&bg_color=00000000" alt="Bahasa yang paling sering dipakai" />
 
 </div>
 
