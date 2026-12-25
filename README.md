@@ -2,11 +2,10 @@
 
 <img src="./assets/header.svg" width="100%" alt="Jhons Janner Samuel Simatupang, Teknik Komputer, Universitas Brawijaya" />
 
-<a href="https://porto-folio-weld.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-172231?style=for-the-badge&logo=vercel&logoColor=7fc4f5" alt="Portfolio" /></a>
-<a href="https://linkedin.com/in/jhons-janner-samuel-s"><img src="https://img.shields.io/badge/LinkedIn-172231?style=for-the-badge" alt="LinkedIn" /></a>
-<a href="https://instagram.com/Jhons_Smtpg"><img src="https://img.shields.io/badge/Instagram-172231?style=for-the-badge&logo=instagram&logoColor=7fc4f5" alt="Instagram" /></a>
-<a href="https://github.com/JhonsJSSimatupang?tab=followers"><img src="https://img.shields.io/github/followers/JhonsJSSimatupang?style=for-the-badge&logo=github&logoColor=7fc4f5&label=Followers&labelColor=172231&color=2c3d52" alt="Followers GitHub" /></a>
-<img src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fkomarev.com%2Fghpvc%2F%3Fusername%3DJhonsJSSimatupang%26style%3Dflat&query=%28%2F%2F%2A%5Blocal-name%28%29%3D%27text%27%5D%29%5Blast%28%29%5D&label=Pengunjung&style=for-the-badge&labelColor=172231&color=2c3d52" alt="Jumlah pengunjung" />
+![views](https://komarev.com/ghpvc/?username=JhonsJSSimatupang&label=VISITORS&color=00ff9c&labelColor=000000&style=flat-square)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=00ff9c)](https://porto-folio-weld.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=00ff9c)](https://linkedin.com/in/jhons-janner-samuel-s)
+[![Instagram](https://img.shields.io/badge/Instagram-000000?style=flat-square&logo=instagram&logoColor=00ff9c)](https://instagram.com/Jhons_Smtpg)
 
 </div>
 
@@ -16,44 +15,30 @@ Sehari-hari saya asisten di Laboratorium Robotika & Embedded System dan meneliti
 
 ## Keahlian
 
-**Utama**
+<div align="center">
 
-<p>
-<img src="https://img.shields.io/badge/ESP32-172231?style=for-the-badge&logo=espressif&logoColor=7fc4f5" alt="ESP32" />
-<img src="https://img.shields.io/badge/Arduino-172231?style=for-the-badge&logo=arduino&logoColor=7fc4f5" alt="Arduino" />
-<img src="https://img.shields.io/badge/AVR-172231?style=for-the-badge" alt="AVR" />
-<img src="https://img.shields.io/badge/C%2B%2B-172231?style=for-the-badge&logo=cplusplus&logoColor=7fc4f5" alt="C++" />
-<img src="https://img.shields.io/badge/Python-172231?style=for-the-badge&logo=python&logoColor=7fc4f5" alt="Python" />
-<img src="https://img.shields.io/badge/MATLAB-172231?style=for-the-badge" alt="MATLAB" />
-<img src="https://img.shields.io/badge/Simulink-172231?style=for-the-badge" alt="Simulink" />
-<img src="https://img.shields.io/badge/ROS_2-172231?style=for-the-badge&logo=ros&logoColor=7fc4f5" alt="ROS 2" />
-<img src="https://img.shields.io/badge/VHDL-172231?style=for-the-badge" alt="VHDL" />
-</p>
+<img src="https://skillicons.dev/icons?i=arduino,cpp,py,matlab,ros,docker,linux,kafka,prometheus,grafana,html,css,mysql,git&perline=7" />
 
-**Web, data, dan server**
+<br/><br/>
 
-<p>
-<img src="https://img.shields.io/badge/HTML-172231?style=for-the-badge&logo=html5&logoColor=7fc4f5" alt="HTML" />
-<img src="https://img.shields.io/badge/CSS-172231?style=for-the-badge&logo=css&logoColor=7fc4f5" alt="CSS" />
-<img src="https://img.shields.io/badge/MySQL-172231?style=for-the-badge&logo=mysql&logoColor=7fc4f5" alt="MySQL" />
-<img src="https://img.shields.io/badge/Docker-172231?style=for-the-badge&logo=docker&logoColor=7fc4f5" alt="Docker" />
-<img src="https://img.shields.io/badge/Kafka-172231?style=for-the-badge&logo=apachekafka&logoColor=7fc4f5" alt="Kafka" />
-<img src="https://img.shields.io/badge/Prometheus-172231?style=for-the-badge&logo=prometheus&logoColor=7fc4f5" alt="Prometheus" />
-<img src="https://img.shields.io/badge/Grafana-172231?style=for-the-badge&logo=grafana&logoColor=7fc4f5" alt="Grafana" />
-</p>
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![Simulink](https://img.shields.io/badge/SIMULINK-E16737?style=for-the-badge&logoColor=white)
+![VHDL](https://img.shields.io/badge/VHDL-543978?style=for-the-badge&logoColor=white)
+![AVR](https://img.shields.io/badge/AVR-EE2737?style=for-the-badge&logoColor=white)
+![Microchip Studio](https://img.shields.io/badge/MICROCHIP_STUDIO-EE2737?style=for-the-badge&logoColor=white)
+![Vivado](https://img.shields.io/badge/VIVADO-ED1C24?style=for-the-badge&logoColor=white)
+![EasyEDA](https://img.shields.io/badge/EASYEDA-1F6FEB?style=for-the-badge&logoColor=white)
+![NI Multisim](https://img.shields.io/badge/NI_MULTISIM-00A94F?style=for-the-badge&logoColor=white)
+![Logisim](https://img.shields.io/badge/LOGISIM-6E5494?style=for-the-badge&logoColor=white)
+![Fusion 360](https://img.shields.io/badge/FUSION_360-FF6C00?style=for-the-badge&logo=autodesk&logoColor=white)
+![Canva](https://img.shields.io/badge/CANVA-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
+![SQL Data Modeler](https://img.shields.io/badge/SQL_DATA_MODELER-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 
-**Alat kerja**
+<br/>
 
-<p>
-<img src="https://img.shields.io/badge/Vivado-172231?style=for-the-badge" alt="Vivado" />
-<img src="https://img.shields.io/badge/Microchip_Studio-172231?style=for-the-badge" alt="Microchip Studio" />
-<img src="https://img.shields.io/badge/EasyEDA-172231?style=for-the-badge&logo=easyeda&logoColor=7fc4f5" alt="EasyEDA" />
-<img src="https://img.shields.io/badge/NI_Multisim-172231?style=for-the-badge" alt="NI Multisim" />
-<img src="https://img.shields.io/badge/Logisim-172231?style=for-the-badge" alt="Logisim" />
-<img src="https://img.shields.io/badge/Fusion_360-172231?style=for-the-badge&logo=autodesk&logoColor=7fc4f5" alt="Fusion 360" />
-<img src="https://img.shields.io/badge/SQL_Data_Modeler-172231?style=for-the-badge" alt="SQL Data Modeler" />
-<img src="https://img.shields.io/badge/Canva-172231?style=for-the-badge" alt="Canva" />
-</p>
+`Embedded Systems` · `IoT` · `ESP32 & Arduino` · `FPGA / Vivado` · `PCB Design` · `Hardware Debugging`
+
+</div>
 
 ## Proyek yang bisa dibuka
 
@@ -87,29 +72,6 @@ Klik kartunya untuk masuk ke repo.
 | Academic Information System | Portal akademik multi-peran dengan MySQL |
 | KKN Sumberarum | Revitalisasi website Desa Sumberarum, Blitar |
 | 3D Mechanical Design | Desain mekanik untuk cetak 3D di Fusion 360 |
-
-</details>
-
-## Riset: menyalakan LED tanpa kabel
-
-Di **BAV WP5**, bagian dari proyek BioAcoustic-Vision, saya meneliti *resonant inductive power transfer*. Kuncinya ada di satu frekuensi: saat rangkaian LC beresonansi, arusnya memuncak dan daya paling mudah berpindah.
-
-<img src="./assets/resonansi.svg" width="100%" alt="Kurva resonansi rangkaian LC contoh dengan L 24 mikrohenry dan C 100 nanofarad. Arus memuncak pada 102,7 kilohertz." />
-
-Kurva di atas memakai nilai contoh L = 24 µH, C = 100 nF, dan R = 2 Ω.
-
-**Coba tebak:** kalau kapasitornya diganti jadi empat kali lebih besar, frekuensi resonansinya berubah jadi berapa?
-
-<details>
-<summary><b>Lihat jawabannya</b></summary>
-<br/>
-
-Turun jadi setengahnya, sekitar **51,4 kHz**. Kapasitansi ada di dalam akar, jadi empat kali lipat C hanya membagi dua frekuensinya.
-
-```cpp
-// f0 = 1 / (2π√(L·C))
-float f0 = 1.0f / (2.0f * M_PI * sqrtf(L * C));
-```
 
 </details>
 
