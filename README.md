@@ -1,16 +1,44 @@
 <div align="center">
 
-<img src="./assets/board-header.svg" width="100%" alt="Papan sirkuit bertuliskan Jhons Janner Samuel Simatupang. Daya mengalir nirkabel dari kumparan TX ke RX dan menyalakan LED." />
+<img src="./assets/header.svg" width="100%" alt="Jhons Janner Samuel Simatupang, Teknik Komputer, Universitas Brawijaya" />
 
-<a href="https://porto-folio-weld.vercel.app/"><img src="./assets/link-portfolio.svg" height="50" alt="Portfolio" /></a>
-<a href="https://linkedin.com/in/jhons-janner-samuel-s"><img src="./assets/link-linkedin.svg" height="50" alt="LinkedIn" /></a>
-<a href="https://instagram.com/Jhons_Smtpg"><img src="./assets/link-instagram.svg" height="50" alt="Instagram" /></a>
+<a href="https://porto-folio-weld.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-172231?style=for-the-badge&logo=vercel&logoColor=7fc4f5" alt="Portfolio" /></a>
+<a href="https://linkedin.com/in/jhons-janner-samuel-s"><img src="https://img.shields.io/badge/LinkedIn-172231?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="https://instagram.com/Jhons_Smtpg"><img src="https://img.shields.io/badge/Instagram-172231?style=for-the-badge&logo=instagram&logoColor=7fc4f5" alt="Instagram" /></a>
+<a href="https://github.com/JhonsJSSimatupang?tab=followers"><img src="https://img.shields.io/github/followers/JhonsJSSimatupang?style=for-the-badge&logo=github&logoColor=7fc4f5&label=Followers&labelColor=172231&color=2c3d52" alt="Followers GitHub" /></a>
+<img src="https://komarev.com/ghpvc/?username=JhonsJSSimatupang&label=Pengunjung&color=2c3d52&labelColor=172231&style=for-the-badge" alt="Jumlah pengunjung" />
 
 </div>
 
 Halo, saya **Jhons**, mahasiswa Teknik Komputer di Fakultas Ilmu Komputer, Universitas Brawijaya. Saya suka bagian ketika kode mulai menggerakkan sesuatu yang nyata: motor berputar, sensor membaca, LED menyala tanpa kabel.
 
 Sehari-hari saya asisten di Laboratorium Robotika & Embedded System dan meneliti transfer daya nirkabel. Tujuan saya menjadi **Embedded & IoT Engineer**.
+
+## Keahlian
+
+**Utama**
+
+<img src="https://skillicons.dev/icons?i=arduino,cpp,py,matlab,ros" alt="Arduino, C++, Python, MATLAB, ROS" />
+
+<img src="https://img.shields.io/badge/ESP32-172231?style=for-the-badge" alt="ESP32" />
+<img src="https://img.shields.io/badge/AVR-172231?style=for-the-badge" alt="AVR" />
+<img src="https://img.shields.io/badge/VHDL-172231?style=for-the-badge" alt="VHDL" />
+<img src="https://img.shields.io/badge/Simulink-172231?style=for-the-badge" alt="Simulink" />
+
+**Web, data, dan server**
+
+<img src="https://skillicons.dev/icons?i=html,css,mysql,docker,kafka,prometheus,grafana" alt="HTML, CSS, MySQL, Docker, Kafka, Prometheus, Grafana" />
+
+**Alat kerja**
+
+<img src="https://img.shields.io/badge/Vivado-172231?style=for-the-badge" alt="Vivado" />
+<img src="https://img.shields.io/badge/Microchip_Studio-172231?style=for-the-badge" alt="Microchip Studio" />
+<img src="https://img.shields.io/badge/EasyEDA-172231?style=for-the-badge" alt="EasyEDA" />
+<img src="https://img.shields.io/badge/NI_Multisim-172231?style=for-the-badge" alt="NI Multisim" />
+<img src="https://img.shields.io/badge/Logisim-172231?style=for-the-badge" alt="Logisim" />
+<img src="https://img.shields.io/badge/Fusion_360-172231?style=for-the-badge" alt="Fusion 360" />
+<img src="https://img.shields.io/badge/SQL_Data_Modeler-172231?style=for-the-badge" alt="SQL Data Modeler" />
+<img src="https://img.shields.io/badge/Canva-172231?style=for-the-badge" alt="Canva" />
 
 ## Proyek yang bisa dibuka
 
@@ -77,27 +105,18 @@ float f0 = 1.0f / (2.0f * M_PI * sqrtf(L * C));
 - **Chief Design Officer, SOZO STEMplay:** startup permainan anak berbasis STEM
 - **KKN MMD:** revitalisasi website Desa Sumberarum, Blitar
 
-## Bill of materials
+## Statistik
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=arduino,cpp,py,matlab,ros,docker,kafka,prometheus,grafana,html,css,mysql&perline=12" alt="Arduino, C++, Python, MATLAB, ROS, Docker, Kafka, Prometheus, Grafana, HTML, CSS, MySQL" />
-</div>
-<br/>
 
-| Bagian | Komponen |
-|:--|:--|
-| Mikrokontroler | ESP32, Arduino, AVR, Microchip Studio |
-| FPGA dan logika digital | VHDL, Vivado, Logisim |
-| Rangkaian dan PCB | EasyEDA, NI Multisim |
-| Simulasi dan kontrol | MATLAB, Simulink, ROS 2 |
-| Perangkat lunak dan data | C++, Python, Docker, Kafka, MySQL, SQL Data Modeler, HTML, CSS |
-| Desain | Fusion 360, Canva |
+<img src="https://github-readme-stats.vercel.app/api?username=JhonsJSSimatupang&show_icons=true&hide_rank=true&hide=issues&custom_title=Statistik%20GitHub&locale=id&bg_color=101823&title_color=e8eef5&text_color=a3b3c4&icon_color=7fc4f5&border_color=2c3d52&border_radius=12&card_width=400" width="400" alt="Statistik GitHub" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JhonsJSSimatupang&layout=compact&langs_count=6&hide=batchfile,tcl&custom_title=Bahasa%20terbanyak&bg_color=101823&title_color=e8eef5&text_color=a3b3c4&icon_color=7fc4f5&border_color=2c3d52&border_radius=12&card_width=400" width="400" alt="Bahasa yang paling sering dipakai" />
+
+</div>
 
 <div align="center">
 <br/>
 
 Punya ide yang butuh perangkat keras dan kode sekaligus? [Kirim pesan di LinkedIn](https://linkedin.com/in/jhons-janner-samuel-s).
-
-<img src="https://komarev.com/ghpvc/?username=JhonsJSSimatupang&label=pengunjung&color=0d4a38&labelColor=093628&style=flat-square" alt="Jumlah pengunjung" />
 
 </div>
