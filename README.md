@@ -42,12 +42,51 @@ Sehari-hari saya asisten di Laboratorium Robotika & Embedded System dan meneliti
 
 ## Proyek
 
+### Simulasi
+
+<table>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/JhonsJSSimatupang/Realtime-ROS2-Autonomous-Vehicle-Safety"><img src="https://raw.githubusercontent.com/JhonsJSSimatupang/Realtime-ROS2-Autonomous-Vehicle-Safety/HEAD/results/overtake_live_demo.gif" width="100%" alt="Animasi mobil otonom merencanakan jalur dan menyalip rintangan" /></a>
+<h3><a href="https://github.com/JhonsJSSimatupang/Realtime-ROS2-Autonomous-Vehicle-Safety">Autonomous Vehicle Safety</a></h3>
+<p>Mobil otonom menghindari tabrakan secara real-time: melihat rintangan, merencanakan jalur, lalu menyalip.</p>
+<p><code>ROS 2</code> <code>Simulink</code> <code>Python</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/JhonsJSSimatupang/Realtime-ROS2-Autonomous-Vehicle-Safety"><img src="https://raw.githubusercontent.com/JhonsJSSimatupang/Realtime-ROS2-Autonomous-Vehicle-Safety/HEAD/results/hero_tpp_hd.jpg" width="100%" alt="Mobil otonom di jalan kota simulator CARLA dengan kamera dan radar" /></a>
+<h3><a href="https://github.com/JhonsJSSimatupang/Realtime-ROS2-Autonomous-Vehicle-Safety">Uji di simulator CARLA</a></h3>
+<p>Sistem yang sama dijalankan di kota virtual, lengkap dengan kamera, lidar, dan radar jarak.</p>
+<p><code>CARLA</code> <code>Unreal Engine</code></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/JhonsJSSimatupang/Solar-Tracker-Control-Simulation"><img src="https://raw.githubusercontent.com/JhonsJSSimatupang/Solar-Tracker-Control-Simulation/HEAD/docs/images/tracker_3d.gif" width="100%" alt="Animasi 3D tiga panel surya berputar mengikuti matahari" /></a>
+<h3><a href="https://github.com/JhonsJSSimatupang/Solar-Tracker-Control-Simulation">Solar Tracker</a></h3>
+<p>Panel dua sumbu mengikuti matahari dari pagi sampai sore. Energi harian +32% dari panel tetap di simulasi.</p>
+<p><code>MATLAB</code> <code>Simscape Multibody</code> <code>PID</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/JhonsJSSimatupang/Optimal-Data-Center-Cooling"><img src="https://raw.githubusercontent.com/JhonsJSSimatupang/Optimal-Data-Center-Cooling/HEAD/docs/results/overview.png" width="100%" alt="Grafik perbandingan termostat, PI, dan MPC" /></a>
+<h3><a href="https://github.com/JhonsJSSimatupang/Optimal-Data-Center-Cooling">Optimal Data Center Cooling</a></h3>
+<p>Termostat, PI, dan MPC dibandingkan. MPC menurunkan listrik pendinginan 35% di simulasi. Proyek tim.</p>
+<p><code>Simulink</code> <code>Simscape Fluids</code> <code>MPC</code></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/JhonsJSSimatupang/Optimizing-Antenna-Performance-in-an-Indoor-Propagation-Environment"><img src="https://raw.githubusercontent.com/JhonsJSSimatupang/Optimizing-Antenna-Performance-in-an-Indoor-Propagation-Environment/HEAD/Images/coverage_feasibility.png" width="100%" alt="Peta kekuatan sinyal tiga antena di dalam ruangan" /></a>
+<h3><a href="https://github.com/JhonsJSSimatupang/Optimizing-Antenna-Performance-in-an-Indoor-Propagation-Environment">Indoor Antenna Optimization</a></h3>
+<p>Peta sinyal di dalam ruangan untuk mencari antena dengan daya pancar paling kecil. Proyek tim.</p>
+<p><code>MATLAB</code> <code>Ray Tracing</code></p>
+</td>
+</tr>
+</table>
+
+### Lainnya
+
 | Proyek | Isinya | Dibuat dengan |
 |:--|:--|:--|
-| [**Autonomous Vehicle Safety**](https://github.com/JhonsJSSimatupang/Realtime-ROS2-Autonomous-Vehicle-Safety) | Menghindari tabrakan secara real-time, diuji di simulator CARLA | ROS 2, Simulink |
-| [**Solar Tracker**](https://github.com/JhonsJSSimatupang/Solar-Tracker-Control-Simulation) | Panel dua sumbu mengikuti matahari, energi +32% dari panel tetap di simulasi | MATLAB, Simscape |
-| [**Optimal Data Center Cooling**](https://github.com/JhonsJSSimatupang/Optimal-Data-Center-Cooling) | Nonlinear MPC, listrik pendinginan turun 35% di simulasi. Proyek tim | Simulink, Simscape |
-| [**Indoor Antenna Optimization**](https://github.com/JhonsJSSimatupang/Optimizing-Antenna-Performance-in-an-Indoor-Propagation-Environment) | Mencari posisi antena dengan daya pancar paling kecil. Proyek tim | MATLAB |
 | [**Snake Game di FPGA**](https://github.com/JhonsJSSimatupang/Project-Sistem-Digital-Lanjut---Snake-Game-VHDL-FPGA-Basys-3) | Game Snake dengan VGA dan keyboard PS/2 di Basys 3 | VHDL, Vivado |
 | [**Deteksi Gas LPG**](https://github.com/JhonsJSSimatupang/Sistem-pendeteksi-kebocoran-Project-MnM) | Alarm kebocoran lewat LCD, buzzer, dan LED | ESP32, C++ |
 | [**Pipeline Telematika Bus**](https://github.com/JhonsJSSimatupang/PID-C-05) | Pemantauan bus kota secara real-time. Proyek kelompok | MQTT, Kafka, Spark |
