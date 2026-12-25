@@ -1,0 +1,37 @@
+name: Contribution snake
+
+on:
+  schedule:
+    - cron: '17 18 * * *' # every day at 01:17 in Jakarta
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/snake.py, .github/workflows/snake.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: snake
+  cancel-in-progress: true
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Draw the snake
+        run: |
+          mkdir dist
+          python3 scripts/snake.py "$GITHUB_REPOSITORY_OWNER" dist/snake.svg
+      - name: Publish to the output branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan output
+          git rm -rfq --cached .
+          git add -f dist/snake.svg
+          git mv dist/snake.svg snake.svg
+          git commit -qm "Update contribution snake"
+          git push -f origin output
