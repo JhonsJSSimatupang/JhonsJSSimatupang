@@ -111,6 +111,8 @@ I work as an assistant at the Robotics & Embedded Systems Laboratory and researc
 - **Chief Design Officer, SOZO STEMplay:** a startup making STEM-based children's games
 - **Community Service Program (KKN MMD):** website revamp for Sumberarum Village, Blitar
 
+<img src="./assets/signal.svg" width="100%" alt="" />
+
 ## GitHub Stats
 
 <div align="center">
@@ -120,6 +122,8 @@ I work as an assistant at the Robotics & Embedded Systems Laboratory and researc
 <p align="center"><img src="https://streak-stats.demolab.com?user=JhonsJSSimatupang&theme=tokyonight&hide_border=true&background=00000000" alt="GitHub contribution streak" /></p>
 
 <p align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JhonsJSSimatupang&layout=compact&langs_count=6&hide=batchfile,tcl&theme=tokyonight&hide_border=true&bg_color=00000000" alt="Most used languages" /></p>
+
+<img src="https://raw.githubusercontent.com/JhonsJSSimatupang/JhonsJSSimatupang/output/snake.svg" width="100%" alt="Snake eating my GitHub contributions" />
 
 </div>
 
