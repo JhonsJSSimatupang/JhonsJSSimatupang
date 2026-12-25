@@ -126,9 +126,19 @@ Sehari-hari saya asisten di Laboratorium Robotika & Embedded System dan meneliti
 
 </div>
 
-<div align="center">
-<br/>
+## Connect with Me
 
-Punya ide yang butuh perangkat keras dan kode sekaligus? [Kirim pesan di LinkedIn](https://linkedin.com/in/jhons-janner-samuel-s).
+<div align="center">
+
+Punya ide yang butuh perangkat keras dan kode sekaligus? Ayo ngobrol.
+
+<p>
+<a href="https://github.com/JhonsJSSimatupang"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://linkedin.com/in/jhons-janner-samuel-s"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPGNpcmNsZSBjeD0iNCIgY3k9IjQiIHI9IjIuNiIvPjxwYXRoIGQ9Ik0xLjggOC44aDQuNFYyMkgxLjh6TTkgOC44aDQuMnYxLjljLjgtMS40IDIuMzAwLTIuMjAwIDQuMjAwLTIuMjAwIDMuOTAwIDAgNSAyLjQwMCA1IDZWMjJIMTh2LTYuNzAwYzAtMS43MDAtLjUtMi45MDAtMi4yMDAtMi45MDBzLTIuNDAwIDEuMzAwLTIuNDAwIDIuOTAwVjIySDl6Ii8%2BPC9zdmc%2B&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://instagram.com/Jhons_Smtpg"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://porto-folio-weld.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-2F86C9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+</p>
+
+<img src="./assets/ombak.svg" width="100%" alt="" />
 
 </div>
