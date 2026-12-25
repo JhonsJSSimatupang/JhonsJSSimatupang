@@ -10,6 +10,8 @@ Hi, I'm **Jhons**, a Computer Engineering student at the Faculty of Computer Sci
 
 I work as an assistant at the Robotics & Embedded Systems Laboratory and research wireless power transfer. My goal is to become an **Embedded & IoT Engineer**.
 
+<img src="./assets/pipeline.svg" width="100%" alt="From sensor to dashboard: MQ-6 sensor, ESP32, MQTT, Kafka, Grafana" />
+
 ## Skills
 
 <div align="center">
